@@ -8,6 +8,7 @@
 
 [![GitHub](https://img.shields.io/badge/GitHub-sasubilliuma1--source-181717?style=for-the-badge&logo=github)](https://github.com/sasubilliuma1-source)
 [![Email](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sasubilliuma1@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/uma-shankar-info)
 
 </div>
 
@@ -53,6 +54,7 @@ I am interested in junior frontend, React, web developer, software engineer, and
 
 - **Location:** Hyderabad, India
 - **Email:** [sasubilliuma1@gmail.com](mailto:sasubilliuma1@gmail.com)
+- **LinkedIn:** [uma-shankar-info](https://linkedin.com/in/uma-shankar-info)
 - **GitHub:** [sasubilliuma1-source](https://github.com/sasubilliuma1-source)
 
 <div align="center">
