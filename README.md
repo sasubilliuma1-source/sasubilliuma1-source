@@ -1,75 +1,62 @@
 <div align="center">
 
-# Hi, I'm Sasubilliuma 👋
+# Hi, I'm Uma Shankar 👋
 
-### Frontend Developer • UI Builder • Security-Minded Engineer
+### Frontend Developer | React • JavaScript • HTML • CSS
 
-<a href="https://github.com/sasubilliuma1-source">
-  <img src="https://img.shields.io/badge/OPEN_TO_WORK-22c55e?style=for-the-badge&logo=github&logoColor=white" alt="Open to work" />
-</a>
-<a href="https://github.com/sasubilliuma1-source?tab=followers">
-  <img src="https://img.shields.io/badge/LET'S_CONNECT-2563eb?style=for-the-badge&logo=github&logoColor=white" alt="Connect on GitHub" />
-</a>
+**Open to junior frontend, web development, and full-stack opportunities**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&text=Sasubilliuma&fontSize=58&fontAlignY=40&color=0:0f172a,50:2563eb,100:22c55e&desc=Building%20clean%20interfaces%20and%20secure%20digital%20experiences&descAlignY=62&descSize=18&animation=fadeIn" alt="Profile banner" />
+[![GitHub](https://img.shields.io/badge/GitHub-sasubilliuma1--source-181717?style=for-the-badge&logo=github)](https://github.com/sasubilliuma1-source)
+[![Email](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sasubilliuma1@gmail.com)
 
 </div>
 
-## 🚀 About Me
+## About
 
-I build polished, responsive, and user-focused web experiences with a strong attention to accessibility and security.
+I am a Hyderabad-based frontend developer building responsive, accessible web interfaces and improving my JavaScript and React skills through hands-on projects.
 
-- 🔭 Building modern frontend projects and reusable UI components
-- 🌱 Improving JavaScript, React, and secure web development practices
-- 🤝 Open to collaborative and recruiter-led opportunities
-- 🛡️ Interested in secure-by-design applications
-- ⚡ Focused on clean code, performance, and memorable interfaces
+I am currently seeking an entry-level or junior developer role where I can contribute to real products, learn from experienced engineers, and grow my full-stack capabilities.
 
-## 🧰 Technology Stack
+- **Focus:** responsive UI, component-based development, and reusable layouts
+- **Tools:** React, JavaScript, HTML5, CSS3, Git, GitHub, and VS Code
+- **Current goals:** strengthen React fundamentals, add testing, and deploy complete applications
+- **Availability:** open to opportunities, internships, and collaborative projects
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,git,github,vscode,tailwind&perPage=8" alt="Core technology stack" />
-</p>
+## Technical Skills
 
-## 📌 Featured Work
+| Area | Skills |
+|---|---|
+| Frontend | HTML5, CSS3, JavaScript, React |
+| Styling | Responsive layouts, Flexbox, CSS Grid |
+| Tools | Git, GitHub, VS Code |
+| Currently learning | APIs, testing, deployment, and full-stack development |
 
-| Project | Description | Technology |
+## Featured Work
+
+| Project | Summary | Link |
 |---|---|---|
-| [US-Hexa](https://github.com/sasubilliuma1-source/US-Hexa) | Public project repository | GitHub project |
-| [Front-end-project-1](https://github.com/sasubilliuma1-source/Front-end-project-1) | Frontend development project | HTML / CSS / JavaScript |
-| [Uma-Hexa](https://github.com/sasubilliuma1-source/Uma-Hexa) | Private project repository | GitHub project |
-| [Test-projects-F-E](https://github.com/sasubilliuma1-source/Test-projects-F-E) | Frontend experiments and testing | HTML / CSS / JavaScript |
+| **Frontend Project 1** | A front-end practice project used to build and improve web interface skills. | [View repository](https://github.com/sasubilliuma1-source/Front-end-project-1) |
+| **Frontend Test Projects** | A collection of HTML, CSS, and JavaScript experiments and UI practice work. | [View repository](https://github.com/sasubilliuma1-source/Test-projects-F-E) |
 
-## 📊 GitHub Activity
+> I am actively improving project structure, documentation, live demos, and measurable outcomes. My next portfolio project will include clear setup instructions, screenshots, and a deployed link.
 
-<div align="center">
+## What I Bring
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=sasubilliuma1-source&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sasubilliuma1-source&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+- A strong willingness to learn and take ownership
+- Attention to responsive layout and user experience
+- Consistent GitHub project practice
+- Clear, maintainable code and a growth mindset
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=sasubilliuma1-source&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+## Let’s Connect
 
-</div>
+I am interested in junior frontend, React, web developer, software engineer, and full-stack entry-level roles.
 
-## 🎯 Career Focus
-
-```text
-Frontend Engineering  ████████████████████  90%
-Responsive UI         ██████████████████    85%
-JavaScript            █████████████████      80%
-Secure Development    ███████████████        72%
-```
-
-## 🤝 Let's Connect
-
-I’m available for internships, entry-level roles, freelance work, and collaborative projects.
-
-- 💼 GitHub: [sasubilliuma1-source](https://github.com/sasubilliuma1-source)
-- 📫 Contact: Update this section with your professional email or portfolio link
-- 🌐 Portfolio: Add your live portfolio URL
+- **Location:** Hyderabad, India
+- **Email:** [sasubilliuma1@gmail.com](mailto:sasubilliuma1@gmail.com)
+- **GitHub:** [sasubilliuma1-source](https://github.com/sasubilliuma1-source)
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=130&section=footer&color=0:22c55e,50:2563eb,100:0f172a" alt="Footer" />
+**Open to work • Available for opportunities • Ready to learn and contribute**
 
 </div>
