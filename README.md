@@ -7,8 +7,8 @@
 <a href="https://github.com/sasubilliuma1-source">
   <img src="https://img.shields.io/badge/OPEN_TO_WORK-22c55e?style=for-the-badge&logo=github&logoColor=white" alt="Open to work" />
 </a>
-<a href="mailto:">
-  <img src="https://img.shields.io/badge/LET'S_CONNECT-2563eb?style=for-the-badge&logo=gmail&logoColor=white" alt="Contact" />
+<a href="https://github.com/sasubilliuma1-source?tab=followers">
+  <img src="https://img.shields.io/badge/LET'S_CONNECT-2563eb?style=for-the-badge&logo=github&logoColor=white" alt="Connect on GitHub" />
 </a>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=220&text=Sasubilliuma&fontSize=58&fontAlignY=40&color=0:0f172a,50:2563eb,100:22c55e&desc=Building%20clean%20interfaces%20and%20secure%20digital%20experiences&descAlignY=62&descSize=18&animation=fadeIn" alt="Profile banner" />
